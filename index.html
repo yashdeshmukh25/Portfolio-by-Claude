@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yash Deshmukh — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<canvas id="canvas-bg"></canvas>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-logo">YD</div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<div id="hero">
+  <div class="hero-badge"><span></span> Open to opportunities</div>
+  <h1 class="hero-name">
+    Yash<br><span class="gradient-text">Deshmukh</span>
+  </h1>
+  <p class="hero-title">
+    <span id="typed-text"></span>
+  </p>
+  <p class="hero-desc">
+    23 y/o MBA student at IIFT Delhi, blending a B.Tech in Electronics with a passion for community building, growth hacking, and product thinking. I love creating things that have real impact.
+  </p>
+  <div class="hero-actions">
+    <a href="#experience" class="btn-primary">View My Journey</a>
+    <a href="#contact" class="btn-outline">Let's Connect</a>
+  </div>
+  <div class="stats-row">
+    <div class="stat">
+      <div class="stat-num" data-target="100000" data-suffix="K+">0</div>
+      <div class="stat-label">Community Members Grown</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num" data-target="200" data-suffix="+">0</div>
+      <div class="stat-label">Events Conducted</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num" data-target="16400" data-suffix="+">0</div>
+      <div class="stat-label">Seller Accounts Analyzed</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num" data-target="5" data-suffix="+">0</div>
+      <div class="stat-label">Certifications</div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about" class="reveal">
+  <div class="section-tag">01 — About</div>
+  <div class="divider"></div>
+  <h2 class="section-title">Who Am I?</h2>
+  <p class="section-subtitle">Engineer turned Business Strategist</p>
+
+  <div class="about-grid">
+    <div>
+      <p class="about-text">
+        I'm pursuing an <strong>MBA in International Business</strong> from the prestigious Indian Institute of Foreign Trade (IIFT), New Delhi — currently in my second year. Before this, I completed a <strong>B.Tech in Electronics & Telecommunications</strong> from Government College of Engineering Nagpur.
+      </p>
+      <br />
+      <p class="about-text">
+        My journey spans community building, growth marketing, product thinking, and data-driven strategy. I'm equally comfortable diving into analytics dashboards and hosting large-scale events.
+      </p>
+    </div>
+    <div class="about-info-col">
+      <div class="glass-card about-info-card">
+        <div class="about-info-icon">📍</div>
+        <div>
+          <div class="about-info-label">Location</div>
+          <div class="about-info-value">New Delhi, India</div>
+        </div>
+      </div>
+      <div class="glass-card about-info-card">
+        <div class="about-info-icon">🎓</div>
+        <div>
+          <div class="about-info-label">Currently</div>
+          <div class="about-info-value">MBA, International Business @ IIFT</div>
+        </div>
+      </div>
+      <div class="glass-card about-info-card">
+        <div class="about-info-icon">💼</div>
+        <div>
+          <div class="about-info-label">Last Role</div>
+          <div class="about-info-value">Management Trainee Intern @ Flipkart</div>
+        </div>
+      </div>
+      <div class="glass-card about-info-card">
+        <div class="about-info-icon">🌐</div>
+        <div>
+          <div class="about-info-label">Language</div>
+          <div class="about-info-value">English (Professional Working)</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="reveal">
+  <div class="section-tag">02 — Experience</div>
+  <div class="divider"></div>
+  <h2 class="section-title">My Journey</h2>
+  <p class="section-subtitle">Click any role to expand details</p>
+
+  <div class="timeline">
+
+    <div class="timeline-item">
+      <div class="timeline-dot" style="background:var(--accent3);box-shadow:0 0 10px var(--accent3)"></div>
+      <div class="glass-card timeline-card">
+        <div class="tl-header">
+          <div>
+            <div class="tl-company">🛒 Flipkart</div>
+            <div class="tl-role">Management Trainee Intern — Ads Marketplace</div>
+            <div class="tl-location">📌 Bengaluru, Karnataka, India</div>
+          </div>
+          <span class="tl-date">Apr 2025 – Jun 2025</span>
+        </div>
+        <div class="tl-desc">
+          Specialized in data-driven operations and strategy within the Ads Marketplace (MP) Agency team. Analyzed data from over <strong>16,400 seller accounts</strong> and evaluated the productivity of <strong>69 agents</strong> to pinpoint critical contribution and efficiency gaps. Built a comprehensive dashboard for daily progress monitoring and developed a competitive ad density tracker to benchmark Flipkart Ads. Mapped the contact-to-conversion funnel — directly supporting strategic decision-making and seller outreach effectiveness.
+        </div>
+        <button class="tl-toggle" onclick="toggleTL(this)">See more <span class="tl-arrow">▼</span></button>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="glass-card timeline-card">
+        <div class="tl-header">
+          <div>
+            <div class="tl-company">💼 Social Capital Inc.</div>
+            <div class="tl-role">Founder's Office Intern</div>
+          </div>
+          <span class="tl-date">Aug 2023 – Sep 2023</span>
+        </div>
+        <div class="tl-desc">
+          Worked closely with the founders for 2 months, gaining exposure to early-stage startup operations, strategic thinking, and executive workflows.
+        </div>
+        <button class="tl-toggle" onclick="toggleTL(this)">See more <span class="tl-arrow">▼</span></button>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot" style="background:var(--accent2);box-shadow:0 0 10px var(--accent2)"></div>
+      <div class="glass-card timeline-card">
+        <div class="tl-header">
+          <div>
+            <div class="tl-company">🎵 Spilll</div>
+            <div class="tl-role">Growth & Community Manager</div>
+          </div>
+          <span class="tl-date">Jan 2023 – Jun 2023</span>
+        </div>
+        <div class="tl-desc">
+          Worked on an audio-based social network in stealth mode. Brainstormed numerous growth strategies and grew the community from <strong>70 → 5,000+</strong> members (3 WhatsApp communities). Used WhatsApp Tools for acquisition, Instagram & LinkedIn hacks for growth, and built engagement strategies. Documented all statistics in Excel and deepened analytics skills.
+        </div>
+        <button class="tl-toggle" onclick="toggleTL(this)">See more <span class="tl-arrow">▼</span></button>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="glass-card timeline-card">
+        <div class="tl-header">
+          <div>
+            <div class="tl-company">🔥 Flam</div>
+            <div class="tl-role">Community Manager</div>
+          </div>
+          <span class="tl-date">Feb 2023 – Mar 2023</span>
+        </div>
+        <div class="tl-desc">
+          Managed community operations and engagement for Flam.
+        </div>
+        <button class="tl-toggle" onclick="toggleTL(this)">See more <span class="tl-arrow">▼</span></button>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot" style="background:var(--accent3);box-shadow:0 0 10px var(--accent3)"></div>
+      <div class="glass-card timeline-card">
+        <div class="tl-header">
+          <div>
+            <div class="tl-company">🔵 BlueLearn (previously Clinify)</div>
+            <div class="tl-role">Events & Community Management</div>
+          </div>
+          <span class="tl-date">Oct 2020 – Jan 2023</span>
+        </div>
+        <div class="tl-desc">
+          India's largest student community. Joined at <strong>~10 team members</strong> when community size was 1,000 — helped grow it to <strong>1,00,000+</strong>. Conducted <strong>200+ events</strong> (Guest Lectures, Workshops, Live QnAs, Hackathons, Gaming Tournaments) and 50+ virtual meetups. Managed a 25,000-member WhatsApp network across <strong>200+ individual groups</strong>. Responsible for community partnerships, hiring moderators, YouTube streaming, and clubs management.
+        </div>
+        <button class="tl-toggle" onclick="toggleTL(this)">See more <span class="tl-arrow">▼</span></button>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="glass-card timeline-card">
+        <div class="tl-header">
+          <div>
+            <div class="tl-company">💻 Google Developer Student Club — GCOEN</div>
+            <div class="tl-role">Social Media & Outreach Lead → Management Team</div>
+            <div class="tl-location">📌 Nagpur, Maharashtra</div>
+          </div>
+          <span class="tl-date">Sep 2021 – Jul 2023</span>
+        </div>
+        <div class="tl-desc">
+          1 year 11 months total. Led social media & outreach (Aug 2022 – Jul 2023) and was part of the management team (Sep 2021 – Aug 2022). Served as active tech-community leader in the undergraduate college ecosystem.
+        </div>
+        <button class="tl-toggle" onclick="toggleTL(this)">See more <span class="tl-arrow">▼</span></button>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="glass-card timeline-card">
+        <div class="tl-header">
+          <div>
+            <div class="tl-company">🤝 Campus Ambassadorships</div>
+            <div class="tl-role">IMUNA & Unacademy</div>
+          </div>
+          <span class="tl-date">Dec 2020 – Feb 2021</span>
+        </div>
+        <div class="tl-desc">
+          Campus Ambassador for International Model United Nations Association (IMUNA) and Unacademy — representing both platforms at the college level, driving awareness and outreach.
+        </div>
+        <button class="tl-toggle" onclick="toggleTL(this)">See more <span class="tl-arrow">▼</span></button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="reveal">
+  <div class="section-tag">03 — Skills</div>
+  <div class="divider"></div>
+  <h2 class="section-title">What I Bring</h2>
+  <p class="section-subtitle">A blend of technical and strategic capabilities</p>
+
+  <div class="skills-grid">
+    <div class="glass-card skill-card">
+      <div class="skill-cat-icon">🚀</div>
+      <div class="skill-cat-name">Growth & Marketing</div>
+      <div class="skill-bar-wrap">
+        <div class="skill-name"><span>Community Growth</span><span>95%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-w="95"></div></div>
+      </div>
+      <div class="skill-bar-wrap">
+        <div class="skill-name"><span>Social Media Strategy</span><span>88%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-w="88"></div></div>
+      </div>
+      <div class="skill-bar-wrap">
+        <div class="skill-name"><span>Digital Advertising</span><span>80%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-w="80"></div></div>
+      </div>
+    </div>
+
+    <div class="glass-card skill-card">
+      <div class="skill-cat-icon">📊</div>
+      <div class="skill-cat-name">Data & Analytics</div>
+      <div class="skill-bar-wrap">
+        <div class="skill-name"><span>Excel / Dashboards</span><span>85%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-w="85"></div></div>
+      </div>
+      <div class="skill-bar-wrap">
+        <div class="skill-name"><span>Funnel Analysis</span><span>82%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-w="82"></div></div>
+      </div>
+      <div class="skill-bar-wrap">
+        <div class="skill-name"><span>Market Research</span><span>78%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-w="78"></div></div>
+      </div>
+    </div>
+
+    <div class="glass-card skill-card">
+      <div class="skill-cat-icon">🛠️</div>
+      <div class="skill-cat-name">Product & Management</div>
+      <div class="skill-bar-wrap">
+        <div class="skill-name"><span>Event Planning</span><span>92%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-w="92"></div></div>
+      </div>
+      <div class="skill-bar-wrap">
+        <div class="skill-name"><span>Product Thinking</span><span>78%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-w="78"></div></div>
+      </div>
+      <div class="skill-bar-wrap">
+        <div class="skill-name"><span>Project Management</span><span>80%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-w="80"></div></div>
+      </div>
+    </div>
+
+    <div class="glass-card skill-card">
+      <div class="skill-cat-icon">💻</div>
+      <div class="skill-cat-name">Tech & Tools</div>
+      <div class="skill-tags">
+        <span class="tag">Discord</span>
+        <span class="tag">WhatsApp Tools</span>
+        <span class="tag">Web Dev</span>
+        <span class="tag">Automation</span>
+        <span class="tag">Programmatic Ads</span>
+        <span class="tag">Lean Six Sigma</span>
+        <span class="tag">YouTube Studio</span>
+        <span class="tag">Canva</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="reveal">
+  <div class="section-tag">04 — Education</div>
+  <div class="divider"></div>
+  <h2 class="section-title">Academic Background</h2>
+  <p class="section-subtitle">Engineer at heart, Business strategist by choice</p>
+
+  <div class="edu-grid">
+    <div class="glass-card edu-card">
+      <div class="edu-icon">🏛️</div>
+      <div class="edu-school">Indian Institute of Foreign Trade</div>
+      <div class="edu-degree">MBA — International Business</div>
+      <div class="edu-year">July 2024 – April 2026</div>
+    </div>
+    <div class="glass-card edu-card">
+      <div class="edu-icon">⚡</div>
+      <div class="edu-school">Govt. College of Engineering, Nagpur</div>
+      <div class="edu-degree">B.Tech — Electronics & Telecommunications</div>
+      <div class="edu-year">2020 – 2024</div>
+    </div>
+    <div class="glass-card edu-card">
+      <div class="edu-icon">🔬</div>
+      <div class="edu-school">Dr. M.K. Umathe Junior Science College</div>
+      <div class="edu-degree">Science — PCM with Electronics</div>
+      <div class="edu-year">2018 – 2020</div>
+    </div>
+    <div class="glass-card edu-card">
+      <div class="edu-icon">📚</div>
+      <div class="edu-school">Somalwar Academy Education Society</div>
+      <div class="edu-degree">Schooling</div>
+      <div class="edu-year">2008 – 2018</div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certs" class="reveal">
+  <div class="section-tag">05 — Certifications</div>
+  <div class="divider"></div>
+  <h2 class="section-title">Credentials</h2>
+  <p class="section-subtitle">Continuously upskilling</p>
+
+  <div class="cert-list">
+    <div class="glass-card cert-card">
+      <div class="cert-icon">🌐</div>
+      <div class="cert-name">The Complete 2023 Web Development Bootcamp</div>
+    </div>
+    <div class="glass-card cert-card">
+      <div class="cert-icon">⚙️</div>
+      <div class="cert-name">Lean Six Sigma Certification</div>
+    </div>
+    <div class="glass-card cert-card">
+      <div class="cert-icon">✈️</div>
+      <div class="cert-name">Independent Travel Manager Certification</div>
+    </div>
+    <div class="glass-card cert-card">
+      <div class="cert-icon">🧩</div>
+      <div class="cert-name">Become a Product Manager</div>
+    </div>
+    <div class="glass-card cert-card">
+      <div class="cert-icon">📋</div>
+      <div class="cert-name">Google Project Management: Specialization</div>
+    </div>
+  </div>
+</section>
+
+<!-- INTERESTS -->
+<section id="interests" class="reveal">
+  <div class="section-tag">06 — Beyond Work</div>
+  <div class="divider"></div>
+  <h2 class="section-title">Things I Love</h2>
+  <p class="section-subtitle">Hover over each to feel the vibe</p>
+
+  <div class="interests-grid">
+    <div class="glass-card interest-card">
+      <span class="interest-icon">📷</span>
+      <div class="interest-name">Photography<br><span style="font-size:.72rem;color:var(--accent)">Canon M50 Mark II</span></div>
+    </div>
+    <div class="glass-card interest-card">
+      <span class="interest-icon">🎵</span>
+      <div class="interest-name">Music<br><span style="font-size:.72rem;color:var(--accent)">Always headphones on</span></div>
+    </div>
+    <div class="glass-card interest-card">
+      <span class="interest-icon">✏️</span>
+      <div class="interest-name">Sketching<br><span style="font-size:.72rem;color:var(--accent)">Digital illustrations</span></div>
+    </div>
+    <div class="glass-card interest-card">
+      <span class="interest-icon">📖</span>
+      <div class="interest-name">Reading<br><span style="font-size:.72rem;color:var(--accent)">Mostly non-fiction</span></div>
+    </div>
+    <div class="glass-card interest-card">
+      <span class="interest-icon">🎸</span>
+      <div class="interest-name">Guitar<br><span style="font-size:.72rem;color:var(--accent)">Learning now</span></div>
+    </div>
+    <div class="glass-card interest-card">
+      <span class="interest-icon">📈</span>
+      <div class="interest-name">Stocks<br><span style="font-size:.72rem;color:var(--accent)">Finance & economics</span></div>
+    </div>
+    <div class="glass-card interest-card">
+      <span class="interest-icon">🎬</span>
+      <div class="interest-name">Cinematography<br><span style="font-size:.72rem;color:var(--accent)">Weekend movies</span></div>
+    </div>
+    <div class="glass-card interest-card">
+      <span class="interest-icon">✈️</span>
+      <div class="interest-name">Travel<br><span style="font-size:.72rem;color:var(--accent)">Exploring the world</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="reveal">
+  <div class="section-tag">07 — Contact</div>
+  <div class="divider" style="margin:0 auto 1rem"></div>
+  <h2 class="section-title">Let's Connect</h2>
+  <p class="section-subtitle">I'd love to have a conversation</p>
+
+  <div class="contact-links">
+    <a href="mailto:ydeshmukh7.yd@gmail.com" class="contact-link cl-email">
+      ✉️ &nbsp;ydeshmukh7.yd@gmail.com
+    </a>
+    <a href="https://www.linkedin.com/in/yashdeshmukh25" target="_blank" class="contact-link cl-linkedin">
+      💼 &nbsp;linkedin.com/in/yashdeshmukh25
+    </a>
+  </div>
+
+  <p style="margin-top:3rem;color:var(--muted);font-size:.9rem;">
+    Based in New Delhi · Open to full-time roles & collaborations
+  </p>
+</section>
+
+<footer>
+  <p>Designed &amp; built with ❤️ · Yash Deshmukh © 2025</p>
+</footer>
+
+<script>
+  /* ── Particle canvas ── */
+  const canvas = document.getElementById('canvas-bg');
+  const ctx = canvas.getContext('2d');
+  let W, H, particles;
+  function resize() {
+    W = canvas.width = window.innerWidth;
+    H = canvas.height = window.innerHeight;
+  }
+  function initParticles() {
+    particles = Array.from({length: 80}, () => ({
+      x: Math.random() * W, y: Math.random() * H,
+      r: Math.random() * 1.5 + .3,
+      dx: (Math.random() - .5) * .4, dy: (Math.random() - .5) * .4,
+      alpha: Math.random() * .5 + .1,
+    }));
+  }
+  function drawParticles() {
+    ctx.clearRect(0, 0, W, H);
+    particles.forEach(p => {
+      p.x += p.dx; p.y += p.dy;
+      if (p.x < 0 || p.x > W) p.dx *= -1;
+      if (p.y < 0 || p.y > H) p.dy *= -1;
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+      ctx.fillStyle = `rgba(56,189,248,${p.alpha})`;
+      ctx.fill();
+    });
+    particles.forEach((a, i) => {
+      particles.slice(i + 1).forEach(b => {
+        const dist = Math.hypot(a.x - b.x, a.y - b.y);
+        if (dist < 120) {
+          ctx.beginPath();
+          ctx.strokeStyle = `rgba(56,189,248,${.12 * (1 - dist / 120)})`;
+          ctx.lineWidth = .5;
+          ctx.moveTo(a.x, a.y);
+          ctx.lineTo(b.x, b.y);
+          ctx.stroke();
+        }
+      });
+    });
+    requestAnimationFrame(drawParticles);
+  }
+  window.addEventListener('resize', () => { resize(); initParticles(); });
+  resize(); initParticles(); drawParticles();
+
+  /* ── Typing animation ── */
+  const phrases = [
+    'MBA, International Business',
+    'Community Builder',
+    'Growth Strategist',
+    'Management Trainee @ Flipkart',
+    'Product Enthusiast',
+  ];
+  let pi = 0, ci = 0, deleting = false;
+  const el = document.getElementById('typed-text');
+  function type() {
+    const phrase = phrases[pi];
+    if (!deleting) {
+      el.textContent = phrase.slice(0, ++ci);
+      if (ci === phrase.length) { deleting = true; setTimeout(type, 1800); return; }
+    } else {
+      el.textContent = phrase.slice(0, --ci);
+      if (ci === 0) { deleting = false; pi = (pi + 1) % phrases.length; }
+    }
+    setTimeout(type, deleting ? 45 : 80);
+  }
+  type();
+
+  /* ── Counter animation ── */
+  function animateCounter(el) {
+    const target = parseInt(el.dataset.target);
+    const suffix = el.dataset.suffix || '';
+    const duration = 2000;
+    const start = performance.now();
+    function update(now) {
+      const t = Math.min((now - start) / duration, 1);
+      const ease = 1 - Math.pow(1 - t, 3);
+      const val = Math.floor(ease * target);
+      if (target >= 1000) {
+        el.textContent = (val >= 1000 ? (val / 1000).toFixed(val >= 10000 ? 0 : 1) + 'K' : val) + suffix.replace('K+', '+');
+      } else {
+        el.textContent = val + suffix;
+      }
+      if (t < 1) requestAnimationFrame(update);
+    }
+    requestAnimationFrame(update);
+  }
+  let countersStarted = false;
+  function startCounters() {
+    if (countersStarted) return;
+    countersStarted = true;
+    document.querySelectorAll('.stat-num[data-target]').forEach(animateCounter);
+  }
+  setTimeout(startCounters, 800);
+
+  /* ── Skill bars on scroll ── */
+  const skillObserver = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.querySelectorAll('.skill-fill').forEach(bar => {
+          bar.style.width = bar.dataset.w + '%';
+        });
+      }
+    });
+  }, { threshold: .2 });
+  document.querySelectorAll('.skills-grid').forEach(g => skillObserver.observe(g));
+
+  /* ── Reveal on scroll ── */
+  const revealObserver = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) e.target.classList.add('visible');
+    });
+  }, { threshold: .1 });
+  document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+  /* ── Timeline toggle ── */
+  function toggleTL(btn) {
+    const item = btn.closest('.timeline-item');
+    item.classList.toggle('open');
+    btn.querySelector('.tl-arrow').textContent = item.classList.contains('open') ? '▲' : '▼';
+    btn.firstChild.textContent = item.classList.contains('open') ? 'See less ' : 'See more ';
+  }
+
+  /* ── Cursor glow ── */
+  const glow = document.createElement('div');
+  glow.style.cssText = 'position:fixed;width:300px;height:300px;border-radius:50%;pointer-events:none;z-index:0;transition:opacity .3s;background:radial-gradient(circle,rgba(56,189,248,.06) 0%,transparent 70%);transform:translate(-50%,-50%)';
+  document.body.appendChild(glow);
+  document.addEventListener('mousemove', e => {
+    glow.style.left = e.clientX + 'px';
+    glow.style.top = e.clientY + 'px';
+  });
+</script>
+</body>
+</html>
